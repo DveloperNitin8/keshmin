@@ -1,0 +1,156 @@
+/* 
+===============================================
+   HOTEL KESHMIN - RESPONSIVE STYLES
+===============================================
+*/
+
+/* Media Queries */
+
+/* Large Tablets and smaller desktops (max-width: 991px) */
+@media (max-width: 991px) {
+    .section-title h2 {
+        font-size: 2rem;
+    }
+    .location-wrapper {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    
+    .location-info {
+        padding: 40px 30px;
+    }
+    
+    .location-map {
+        height: 350px;
+        min-height: auto;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+/* Tablets and Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Navigation */
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-wrapper {
+        padding: 30px 20px;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--white);
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 0;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+        transition: var(--transition-fast);
+    }
+
+    .nav-links.active {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .nav-links li a:not(.btn) {
+        display: block;
+        padding: 10px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    /* Hero Section */
+    .hero-text h1 {
+        font-size: 3rem;
+    }
+    
+    .hero {
+        min-height: 500px;
+    }
+
+    /* Quick Booking */
+    .booking-wrapper {
+        padding: 20px;
+    }
+}
+
+/* Small Mobile (max-width: 576px) */
+@media (max-width: 576px) {
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+
+    /* Hero */
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+    }
+
+    .hero-btns .btn {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+
+    /* About Section */
+    .experience-badge {
+        right: 10px;
+        bottom: -15px;
+        padding: 15px;
+    }
+    
+    .experience-years {
+        font-size: 2rem;
+    }
+}
+
+/* Tablets and Mobile (max-width: 991px) for grid adjustments */
+@media (max-width: 991px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-image {
+        margin-top: 20px;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .room-card.featured {
+        transform: scale(1);
+    }
+    
+    .room-card.featured:hover {
+        transform: translateY(-10px);
+    }
+    
+    .why-choose-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
